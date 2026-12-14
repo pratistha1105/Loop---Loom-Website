@@ -93,22 +93,11 @@
                 </div>
                 <div class="collection-actions">
                     <a class="text-link" href="#">View all products</a>
-                    <div class="carousel-controls" aria-label="Product carousel controls">
-                        <button class="carousel-arrow" type="button" data-carousel-direction="-1" aria-label="Scroll products left">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="m15 18-6-6 6-6"/>
-                            </svg>
-                        </button>
-                        <button class="carousel-arrow" type="button" data-carousel-direction="1" aria-label="Scroll products right">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="m9 18 6-6-6-6"/>
-                            </svg>
-                        </button>
-                    </div>
                 </div>
             </div>
 
-            <div class="product-grid" id="product-carousel" tabindex="0" aria-label="Product collection">
+            <div class="carousel-container">
+                <div class="product-grid" id="product-carousel" tabindex="0" aria-label="Product collection">
                 <article class="product-card">
                     <div class="product-image product-image-peach">
                         <span class="product-badge">Best Seller</span>
@@ -330,6 +319,19 @@
                     <p>₹300</p>
                     <button class="add-to-cart" type="button">Add to cart</button>
                 </article>
+                </div>
+                <div class="carousel-controls" aria-label="Product carousel controls">
+                    <button class="carousel-arrow" type="button" data-carousel-direction="-1" aria-label="Scroll products left">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m15 18-6-6 6-6"/>
+                        </svg>
+                    </button>
+                    <button class="carousel-arrow" type="button" data-carousel-direction="1" aria-label="Scroll products right">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m9 18 6-6-6-6"/>
+                        </svg>
+                    </button>
+                </div>
             </div>
         </section>
 

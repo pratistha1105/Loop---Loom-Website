@@ -298,12 +298,20 @@ h1 {
 .collection-actions {
     display: flex;
     align-items: center;
-    gap: 16px;
+}
+
+.carousel-container {
+    position: relative;
 }
 
 .carousel-controls {
+    position: absolute;
+    inset: 0 -20px;
     display: flex;
-    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 3;
+    pointer-events: none;
 }
 
 .carousel-arrow {
@@ -314,10 +322,11 @@ h1 {
     padding: 0;
     border: 1px solid #71836F;
     border-radius: 50%;
-    background: transparent;
+    background: var(--cream);
     color: #5D715B;
     cursor: pointer;
     transition: background 180ms ease, border-color 180ms ease, color 180ms ease;
+    pointer-events: auto;
 }
 
 .carousel-arrow:hover {
