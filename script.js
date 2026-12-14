@@ -10,3 +10,18 @@ document.querySelectorAll(".wishlist-button").forEach((button) => {
         );
     });
 });
+
+const productCarousel = document.querySelector("#product-carousel");
+
+document.querySelectorAll("[data-carousel-direction]").forEach((button) => {
+    button.addEventListener("click", () => {
+        const firstCard = productCarousel.querySelector(".product-card");
+        const gap = Number.parseFloat(getComputedStyle(productCarousel).columnGap) || 0;
+        const direction = Number(button.dataset.carouselDirection);
+
+        productCarousel.scrollBy({
+            left: direction * (firstCard.getBoundingClientRect().width + gap),
+            behavior: "smooth"
+        });
+    });
+});
